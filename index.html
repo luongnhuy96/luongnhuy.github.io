@@ -146,16 +146,243 @@
         <!-- SQL -->
         <section id="sql" class="card">
           <h2 class="section-title">SQL <span class="pill">Cơ bản → Nâng cao</span></h2>
-          <p class="desc">Từ SELECT/WHERE đến Window Functions, CTE, tối ưu truy vấn. Có script kèm data mẫu.</p>
-          <ul class="lessons">
-            <li><a href="posts/sql/01-select-where.html">01 • SELECT &amp; WHERE – Lọc dữ liệu đúng cách</a></li>
-            <li><a href="posts/sql/02-join-cheatsheet.html">02 • JOIN Cheat-Sheet (INNER/LEFT/RIGHT/FULL)</a></li>
-            <li><a href="posts/sql/03-aggregate-groupby.html">03 • GROUP BY &amp; Aggregate – SUM/COUNT/AVG</a></li>
-            <li><a href="posts/sql/04-window-functions.html">04 • Window Functions – RANK, ROW_NUMBER, LAG</a></li>
-            <li><a href="posts/sql/05-cte-subquery.html">05 • CTE &amp; Subquery – Tách logic truy vấn</a></li>
-            <li><a href="posts/sql/06-performance.html">06 • Tối ưu truy vấn: Index &amp; Explain Plan</a></li>
-          </ul>
+          <p class="desc">Lộ trình đầy đủ: từ cú pháp cơ bản, DB/TABLE, query & clause, operators, aggregate, constraints, joins, functions, views/indexes, subquery, đến chủ đề nâng cao & bài tập phỏng vấn.</p>
+
+          <!-- 1. SQL Basics -->
+          <details open>
+            <summary><strong>SQL Basics</strong> — Giới thiệu, Data Types, Operators, Commands</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/basics/introduction.html">Introduction</a></li>
+              <li><a href="posts/sql/basics/data-types.html">Data Types</a></li>
+              <li><a href="posts/sql/basics/operators-overview.html">Operators (overview)</a></li>
+              <li><a href="posts/sql/basics/commands.html">Core Commands</a></li>
+            </ul>
+          </details>
+
+          <!-- 2. SQL Database -->
+          <details>
+            <summary><strong>SQL Database</strong> — Tạo & quản lý database</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/database/create-database.html">CREATE Database</a></li>
+              <li><a href="posts/sql/database/select-database.html">SELECT (USE) Database</a></li>
+              <li><a href="posts/sql/database/rename-database.html">RENAME Database</a></li>
+              <li><a href="posts/sql/database/drop-database.html">DROP Database</a></li>
+            </ul>
+          </details>
+
+          <!-- 3. SQL Tables -->
+          <details>
+            <summary><strong>SQL Tables</strong> — Tạo, sửa, dọn bảng</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/tables/create-table.html">CREATE TABLE</a></li>
+              <li><a href="posts/sql/tables/alter-table.html">ALTER TABLE</a></li>
+              <li><a href="posts/sql/tables/rename-table.html">RENAME TABLE</a></li>
+              <li><a href="posts/sql/tables/copy-table.html">COPY TABLE</a></li>
+              <li><a href="posts/sql/tables/temp-table.html">TEMP TABLE</a></li>
+              <li><a href="posts/sql/tables/truncate-table.html">TRUNCATE TABLE</a></li>
+              <li><a href="posts/sql/tables/drop-table.html">DROP TABLE</a></li>
+            </ul>
+          </details>
+
+          <!-- 4. SQL Queries -->
+          <details>
+            <summary><strong>SQL Queries</strong> — SELECT/INSERT/UPDATE/DELETE</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/queries/select.html">SELECT Statement</a></li>
+              <li><a href="posts/sql/queries/insert-into.html">INSERT INTO</a></li>
+              <li><a href="posts/sql/queries/insert-multiple.html">INSERT Multiple Rows</a></li>
+              <li><a href="posts/sql/queries/update.html">UPDATE Statement</a></li>
+              <li><a href="posts/sql/queries/delete.html">DELETE Statement</a></li>
+              <li><a href="posts/sql/queries/delete-duplicates.html">DELETE Duplicate Rows</a></li>
+            </ul>
+          </details>
+
+          <!-- 5. SQL Clauses -->
+          <details>
+            <summary><strong>SQL Clauses</strong> — WHERE, GROUP BY, HAVING, ORDER BY…</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/clauses/where.html">WHERE Clause</a></li>
+              <li><a href="posts/sql/clauses/order-by.html">ORDER BY Clause</a></li>
+              <li><a href="posts/sql/clauses/group-by.html">GROUP BY Clause</a></li>
+              <li><a href="posts/sql/clauses/having.html">HAVING Clause</a></li>
+              <li><a href="posts/sql/clauses/distinct.html">DISTINCT Clause</a></li>
+              <li><a href="posts/sql/clauses/limit.html">LIMIT / FETCH</a></li>
+              <li><a href="posts/sql/clauses/with-cte.html">WITH Clause (CTE)</a></li>
+              <li><a href="posts/sql/clauses/aliases.html">Aliases</a></li>
+            </ul>
+          </details>
+
+          <!-- 6. SQL Operators -->
+          <details>
+            <summary><strong>SQL Operators</strong> — AND/OR/LIKE/IN/NULL/UNION…</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/operators/and-or.html">AND / OR / Logical Operators</a></li>
+              <li><a href="posts/sql/operators/like.html">LIKE Operator</a></li>
+              <li><a href="posts/sql/operators/in.html">IN Operator</a></li>
+              <li><a href="posts/sql/operators/not-not-equal.html">NOT / NOT EQUAL</a></li>
+              <li><a href="posts/sql/operators/is-null.html">IS NULL</a></li>
+              <li><a href="posts/sql/operators/union.html">UNION / UNION ALL</a></li>
+              <li><a href="posts/sql/operators/except.html">EXCEPT</a></li>
+              <li><a href="posts/sql/operators/intersect.html">INTERSECT</a></li>
+              <li><a href="posts/sql/operators/between.html">BETWEEN</a></li>
+              <li><a href="posts/sql/operators/all-any.html">ALL and ANY</a></li>
+              <li><a href="posts/sql/operators/exists.html">EXISTS</a></li>
+              <li><a href="posts/sql/operators/case.html">CASE Operator</a></li>
+            </ul>
+          </details>
+
+          <!-- 7. Aggregate Functions -->
+          <details>
+            <summary><strong>SQL Aggregate Functions</strong> — COUNT/SUM/MIN/MAX/AVG</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/aggregates/overview.html">Aggregate Function (overview)</a></li>
+              <li><a href="posts/sql/aggregates/count.html">COUNT()</a></li>
+              <li><a href="posts/sql/aggregates/sum.html">SUM()</a></li>
+              <li><a href="posts/sql/aggregates/min.html">MIN()</a></li>
+              <li><a href="posts/sql/aggregates/max.html">MAX()</a></li>
+              <li><a href="posts/sql/aggregates/avg.html">AVG()</a></li>
+            </ul>
+          </details>
+
+          <!-- 8. Data Constraints -->
+          <details>
+            <summary><strong>Data Constraints</strong> — Khóa & ràng buộc dữ liệu</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/constraints/not-null.html">NOT NULL</a></li>
+              <li><a href="posts/sql/constraints/primary-key.html">Primary Key</a></li>
+              <li><a href="posts/sql/constraints/foreign-key.html">Foreign Key</a></li>
+              <li><a href="posts/sql/constraints/composite-key.html">Composite Key</a></li>
+              <li><a href="posts/sql/constraints/unique.html">Unique</a></li>
+              <li><a href="posts/sql/constraints/alternate-key.html">Alternate Key</a></li>
+              <li><a href="posts/sql/constraints/check.html">CHECK</a></li>
+              <li><a href="posts/sql/constraints/default.html">DEFAULT</a></li>
+            </ul>
+          </details>
+
+          <!-- 9. SQL Joins -->
+          <details>
+            <summary><strong>SQL Joins</strong> — Kết bảng</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/joins/join-overview.html">JOIN (overview)</a></li>
+              <li><a href="posts/sql/joins/inner.html">INNER JOIN</a></li>
+              <li><a href="posts/sql/joins/left.html">LEFT JOIN</a></li>
+              <li><a href="posts/sql/joins/right.html">RIGHT JOIN</a></li>
+              <li><a href="posts/sql/joins/full.html">FULL JOIN</a></li>
+              <li><a href="posts/sql/joins/cross.html">CROSS JOIN</a></li>
+              <li><a href="posts/sql/joins/self.html">SELF JOIN</a></li>
+              <li><a href="posts/sql/joins/update-join.html">UPDATE with JOIN</a></li>
+              <li><a href="posts/sql/joins/delete-join.html">DELETE JOIN</a></li>
+              <li><a href="posts/sql/joins/recursive.html">Recursive JOIN</a></li>
+            </ul>
+          </details>
+
+          <!-- 10. SQL Functions -->
+          <details>
+            <summary><strong>SQL Functions</strong> — Date, String, Numeric, JSON…</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/functions/date.html">Date Functions</a></li>
+              <li><a href="posts/sql/functions/string.html">String Functions</a></li>
+              <li><a href="posts/sql/functions/numeric.html">Numeric Functions</a></li>
+              <li><a href="posts/sql/functions/statistical.html">Statistical Functions</a></li>
+              <li><a href="posts/sql/functions/json.html">JSON Functions</a></li>
+              <li><a href="posts/sql/functions/conversion.html">Conversion Functions</a></li>
+              <li><a href="posts/sql/functions/datatype.html">Datatype Functions</a></li>
+              <li><a href="posts/sql/functions/ltrim.html">LTRIM / RTRIM / UPPER</a></li>
+            </ul>
+          </details>
+
+          <!-- 11. SQL Views -->
+          <details>
+            <summary><strong>SQL Views</strong> — Tạo & quản trị View</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/views/create-view.html">CREATE VIEW</a></li>
+              <li><a href="posts/sql/views/update-view.html">UPDATE VIEW</a></li>
+              <li><a href="posts/sql/views/rename-view.html">RENAME VIEW</a></li>
+              <li><a href="posts/sql/views/drop-view.html">DROP VIEW</a></li>
+            </ul>
+          </details>
+
+          <!-- 12. SQL Indexes -->
+          <details>
+            <summary><strong>SQL Indexes</strong> — Tối ưu truy vấn</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/indexes/index-overview.html">Indexes</a></li>
+              <li><a href="posts/sql/indexes/create-index.html">Create Index</a></li>
+              <li><a href="posts/sql/indexes/drop-index.html">Drop Index</a></li>
+              <li><a href="posts/sql/indexes/show-indexes.html">Show Indexes</a></li>
+              <li><a href="posts/sql/indexes/unique-index.html">Unique Index</a></li>
+              <li><a href="posts/sql/indexes/clustered-vs-nonclustered.html">Clustered vs Non-Clustered</a></li>
+            </ul>
+          </details>
+
+          <!-- 13. SQL Subquery -->
+          <details>
+            <summary><strong>SQL Subquery</strong> — Lồng truy vấn</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/subquery/overview.html">Subquery</a></li>
+              <li><a href="posts/sql/subquery/correlated.html">Correlated Subqueries</a></li>
+              <li><a href="posts/sql/subquery/nested.html">Nested Queries</a></li>
+            </ul>
+          </details>
+
+          <!-- 14. Misc & Advanced -->
+          <details>
+            <summary><strong>Miscellaneous Topics</strong> — Wildcards, Pivot, Trigger, Performance…</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/misc/wildcards.html">Wildcards Operators</a></li>
+              <li><a href="posts/sql/misc/comments.html">Comments</a></li>
+              <li><a href="posts/sql/misc/pivot-unpivot.html">Pivot & Unpivot</a></li>
+              <li><a href="posts/sql/misc/triggers.html">Trigger</a></li>
+              <li><a href="posts/sql/misc/performance-tuning.html">Performance Tuning</a></li>
+              <li><a href="posts/sql/misc/stored-procedures.html">Stored Procedures</a></li>
+              <li><a href="posts/sql/misc/transactions.html">Transactions</a></li>
+              <li><a href="posts/sql/misc/sequences-auto-inc.html">Sequences & Auto Increment</a></li>
+              <li><a href="posts/sql/misc/window-functions.html">Window Functions</a></li>
+              <li><a href="posts/sql/misc/cursors.html">Cursors</a></li>
+              <li><a href="posts/sql/misc/cte.html">Common Table Expressions</a></li>
+              <li><a href="posts/sql/misc/regex.html">Regular Expressions</a></li>
+              <li><a href="posts/sql/misc/dynamic-sql.html">Dynamic SQL</a></li>
+              <li><a href="posts/sql/misc/hosting.html">Hosting</a></li>
+              <li><a href="posts/sql/misc/database-tuning.html">Database Tuning</a></li>
+            </ul>
+          </details>
+
+          <!-- 15. Exercises & Interview -->
+          <details>
+            <summary><strong>Exercises / Interview / Cheat Sheet</strong></summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/practice/exercises.html">Exercises</a></li>
+              <li><a href="posts/sql/practice/quiz.html">Quiz</a></li>
+              <li><a href="posts/sql/practice/interview.html">Interview Questions</a></li>
+              <li><a href="posts/sql/practice/query-interview.html">Query Interview Questions</a></li>
+              <li><a href="posts/sql/practice/cheatsheet.html">Cheat Sheet</a></li>
+              <li><a href="posts/sql/practice/30-days-sql.html">30 Days of SQL – Plan</a></li>
+            </ul>
+          </details>
+
+          <!-- 16. Advanced SQL & Databases -->
+          <details>
+            <summary><strong>Advanced SQL & Databases</strong> — Thiết kế, Normalization, Bảo mật, Kết nối</summary>
+            <ul class="lessons">
+              <li><a href="posts/sql/design/er-model.html">ER Model & ERD</a></li>
+              <li><a href="posts/sql/design/er-to-relational.html">Mapping ER → Relational</a></li>
+              <li><a href="posts/sql/design/normalization-intro.html">Normalization Intro</a></li>
+              <li><a href="posts/sql/design/functional-dependency.html">Functional Dependency</a></li>
+              <li><a href="posts/sql/design/normal-forms.html">Normal Forms</a></li>
+              <li><a href="posts/sql/design/denormalization.html">Denormalization</a></li>
+              <li><a href="posts/sql/security/sql-injection.html">SQL Injection & Types</a></li>
+              <li><a href="posts/sql/security/encryption.html">Data Encryption</a></li>
+              <li><a href="posts/sql/security/backup-recovery.html">Backup & Recovery</a></li>
+              <li><a href="posts/sql/connectivity/overview.html">Connectivity Overview</a></li>
+              <li><a href="posts/sql/connectivity/orm.html">ORM / ODM</a></li>
+              <li><a href="posts/sql/connectivity/odbc.html">ODBC</a></li>
+              <li><a href="posts/sql/connectivity/python.html">Kết nối bằng Python</a></li>
+              <li><a href="posts/sql/connectivity/java.html">Kết nối bằng Java</a></li>
+              <li><a href="posts/sql/connectivity/php.html">Kết nối bằng PHP</a></li>
+            </ul>
+          </details>
         </section>
+
 
         <!-- Python -->
         <section id="python" class="card">
